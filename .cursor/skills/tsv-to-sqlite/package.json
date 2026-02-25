@@ -1,0 +1,10 @@
+{
+  "name": "tsv-to-sqlite-skill",
+  "version": "0.1.0",
+  "description": "Skill dependencies for tsv-to-sqlite (TSV to SQLite conversion)",
+  "private": true,
+  "author": "DSoul.org",
+  "dependencies": {
+    "sqlite3": "^5.0.2"
+  }
+}

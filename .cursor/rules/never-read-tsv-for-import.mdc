@@ -1,0 +1,15 @@
+---
+description: Never read TSV or huge files when converting to SQLite or using streaming skills
+alwaysApply: true
+---
+
+# Never read TSV / huge files for import or conversion
+
+When the user asks to **convert TSV to SQLite**, **import TSV**, or use **tsv-to-sqlite** (or tsv-extract, file-line-chunk on large files):
+
+- **Do not** use `Read`, `read_file`, `cat`, or any tool that loads file contents for those TSV paths.
+- **Do not** open TSV files to "check headers", "inspect", or "find paths"—they are often huge (e.g. MusicBrainz dumps) and will cause heap out of memory.
+- **Only** get paths from the user's message or from directory/glob; then **invoke the script** with those paths. The tsv-to-sqlite script streams line-by-line and does not need the agent to open the files.
+
+Correct: run `node .cursor/skills/tsv-to-sqlite/scripts/tsv-to-sqlite.js --out <db> <path1.tsv> <path2.tsv>` with paths from user or glob.  
+Wrong: reading `artist_with_header.tsv` or any TSV to "check" or "inspect" it before running the script.

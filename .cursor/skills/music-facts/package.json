@@ -1,0 +1,10 @@
+{
+  "name": "music-facts-skill",
+  "version": "0.1.0",
+  "description": "Skill dependencies for music-facts (cool music facts from MusicBrainz-style SQLite DB)",
+  "private": true,
+  "author": "DSoul.org",
+  "dependencies": {
+    "sqlite3": "^5.0.2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "project-backup-skill",
+  "version": "0.1.0",
+  "description": "Skill dependencies for project-backup (zip backup respecting .gitignore)",
+  "private": true,
+  "author": "DSoul.org",
+  "dependencies": {
+    "archiver": "^7.0.0",
+    "ignore": "^5.3.0"
+  }
+}

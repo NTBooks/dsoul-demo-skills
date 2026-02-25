@@ -1,0 +1,10 @@
+{
+  "name": "sqlite-query-skill",
+  "version": "0.1.0",
+  "description": "Skill dependencies for sqlite-query (query any SQLite DB via CLI)",
+  "private": true,
+  "author": "DSoul.org",
+  "dependencies": {
+    "sqlite3": "^5.0.2"
+  }
+}

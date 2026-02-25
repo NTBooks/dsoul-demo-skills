@@ -1,0 +1,9 @@
+package-lock.json
+node_modules
+.dsoul
+project-backup-*.zip
+pokedex.sqlite
+*.sqlite
+MusicBrainz_dump
+.openai_key
+musicdb/

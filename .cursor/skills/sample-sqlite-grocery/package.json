@@ -1,0 +1,10 @@
+{
+  "name": "sample-sqlite-grocery-skill",
+  "version": "0.1.0",
+  "description": "Skill dependencies for sample-sqlite-grocery (SQLite grocery demo DB)",
+  "private": true,
+  "author": "DSoul.org",
+  "dependencies": {
+    "sqlite3": "^5.0.2"
+  }
+}
