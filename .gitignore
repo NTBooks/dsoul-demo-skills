@@ -7,3 +7,4 @@ pokedex.sqlite
 MusicBrainz_dump
 .openai_key
 musicdb/
+BACKUP_INFO.txt
